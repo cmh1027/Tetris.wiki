@@ -18,6 +18,7 @@ python main.py
 * DOWN: Drop faster
 * SPACE: Drop to bottom instantly
 * Enter: Restart after game ends
+* H: Hold block
 * R: Reset game
 * S: Rotate block
 * P: Pause game
